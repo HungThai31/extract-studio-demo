@@ -8,7 +8,11 @@ An 89-page graduation thesis goes in, and 879 regions come out: headings, tables
 
 <!-- VIDEO: drag extract-studio-demo.mp4 onto the line below, in the GitHub web editor. The GIF can go once the player is there. -->
 
-![Extract Studio demo](demo.gif)
+
+
+https://github.com/user-attachments/assets/b3a9a806-3839-415d-82db-a789c23b7a0a
+
+
 
 [Download the video (9 MB)](https://github.com/HungThai31/extract-studio-demo/raw/main/extract-studio-demo.mp4)
 
