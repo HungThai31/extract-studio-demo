@@ -36,7 +36,7 @@ An 89-page graduation thesis goes in, and 879 regions come out: headings, tables
 - **Descriptions:** a vision model (Qwen3-VL) describes figures and screenshots.
 - **Output:** one document tree with the position of every region, as JSON or Markdown.
 
-Everything in the video ran on one Apple M2 computer with 16 GB of memory. No page left the machine. The 89 pages took 23 min 35 s, which the video does not show.
+Everything in the video ran on one Apple M2 computer with 16 GB of memory. No page left the machine. The 89 pages took 23 min 35 s; the video starts once that is done.
 
 ## Notes
 
